@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>THESPLITGUY – Mass Bill Splitter</title>
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header class="app-header">
+
+        <h1 class="app-title">THESPLITGUY</h1>
+        <div class="hero-banner">
+            <div class="hero-text">
+                <h2>EAT TOGETHER !! SPLIT SEPARATE</h2>
+                
+
+            </div>
+            <div class="hero-graphic">
+
+                <img src="https://www.willflyforfood.net/wp-content/uploads/2022/11/pakistani-food-biryani.jpg" alt="Biryani" class="hero-img" />
+                <p class="hero-subtext">Because doing math for food sucks</p>
+            </div>
+        </div>
+    </header>
+    <div class="emoji-bg">
+                <span class="floating-emoji" style="left:10%; top:80%; animation-delay:0s;">🌯</span>
+                <span class="floating-emoji" style="left:30%; top:20%; animation-delay:2s;">🍕</span>
+                <span class="floating-emoji" style="left:50%; top:70%; animation-delay:4s;">🥟</span>
+                <span class="floating-emoji" style="left:70%; top:30%; animation-delay:6s;">🧋</span>
+                <span class="floating-emoji" style="left:85%; top:85%; animation-delay:8s;">🍟</span>
+                <span class="floating-emoji" style="left:20%; top:50%; animation-delay:10s;">🍔</span>
+<span class="floating-emoji" style="left:5%; top:20%; animation-delay:12s;">🍛</span>
+
+<span class="floating-emoji" style="left:75%; top:60%; animation-delay:16s;">🍗</span>
+<span class="floating-emoji" style="left:90%; top:30%; animation-delay:18s;">🥤</span>
+            </div>
+    <main class="app-main">
+        <section class="input-section">
+            <label class="input-label">
+                Total Amount (₹)
+                <input type="number" id="total-amount" placeholder="0" min="0" step="0.01" />
+            </label>
+            <label class="input-label">
+                Item Description
+                <input type="text" id="item-desc" placeholder="Late Night Shawarma" />
+            </label>
+            <div class="chips-container">
+                <button class="chip" data-value="Shawarma">🌯 Shawarma</button>
+                <button class="chip" data-value="Pizza">🍕 Pizza</button>
+                <button class="chip" data-value="Samosa">🥟 Samosa</button>
+                <button class="chip" data-value="Cab">🚕 Auto/Cab</button>
+                <button class="chip" data-value="Project">🛠️ Project</button>
+                <button class="chip" data-value="Groceries">🛒 Groceries</button>
+                <button class="chip" data-value="Petrol">⛽ Petrol</button>
+                <button class="chip" data-value="Land">🏞️ Land</button>
+                <button class="chip" data-value="House">🏠 House</button>
+                <button class="chip" data-value="Snacks">🍿 Snacks</button>
+                <button class="chip" data-value="Notes">📝 Notes</button>
+                            <button class="chip" data-value="Biryani">🍛 Biryani</button>
+                <button class="chip" data-value="Fried Rice">🍚 Fried Rice</button>
+                <button class="chip" data-value="Chicken Fry">🍗 Chicken Fry</button>
+                <button class="chip" data-value="Nuggets">🍗 Nuggets</button>
+                <button class="chip" data-value="Milkshake">🥤 Milkshake</button>
+            </div>
+            <div class="people-counter">
+                <span>Number of People</span>
+                <div class="counter-controls">
+                    <button id="decrement" aria-label="Decrease people">–</button>
+                    <span id="people-count">2</span>
+                    <button id="increment" aria-label="Increase people">+</button>
+                </div>
+            </div>
+        </section>
+        <section class="output-section">
+            <div class="per-person-card glass-card">
+                <h3>Each Person Pays:</h3>
+                <p id="per-person-amount">₹0.00</p>
+                <p class="rounded-helper" id="rounded-helper">(Rounded: ₹0)</p>
+            </div>
+            <button class="share-btn" id="share-whatsapp">
+                COPY &amp; SHARE ON WHATSAPP 🚀
+            </button>
+        </section>
+    </main>
+    <div id="toast" class="toast hidden">Copied to Clipboard! Paste in your group chat 🚀</div>
+    <footer class="app-footer">
+        <small>© 2026 THESPLITGUY – Ultra‑Fast Bill Splitting</small>
+    </footer>
+    <canvas id="bg-canvas" class="background-canvas"></canvas>
+</body>
+</html>
